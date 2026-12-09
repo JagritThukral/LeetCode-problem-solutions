@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0049-group-anagrams) |
+| [2301-match-substring-after-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/1470-shuffle-the-array) |
 | [1572-matrix-diagonal-sum](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1929-concatenation-of-array](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/1929-concatenation-of-array) |
+| [2301-match-substring-after-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2402-meeting-rooms-iii) |
 ## Simulation
 |  |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0219-contains-duplicate-ii](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0219-contains-duplicate-ii) |
+| [2301-match-substring-after-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2402-meeting-rooms-iii) |
 ## Sliding Window
 |  |
@@ -135,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0410-split-array-largest-sum) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
