@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0002-add-two-numbers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/1929-concatenation-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2402-meeting-rooms-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0049-group-anagrams) |
 | [0295-find-median-from-data-stream](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0295-find-median-from-data-stream) |
 | [2402-meeting-rooms-iii](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/2402-meeting-rooms-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Union-Find
 |  |
 | ------- |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/0410-split-array-largest-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JagritThukral/LeetCode-problem-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
